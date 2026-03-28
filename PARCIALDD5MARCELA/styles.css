@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Glass+Antiqua&family=Ms+Madi&display=swap');
+
+h1 {
+  font-family: "Ms Madi", cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 70px;
+  text-align: center;
+  background-color: rgb(238, 106, 172);
+  color: white
+}
+
+body {
+  font-family: "Glass Antiqua", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(224, 78, 144);
+  background-color: rgb(255, 236, 248);
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  font-family: "Glass Antiqua", cursive;
+  text-align: center;
+  color: rgb(199, 47, 120);
+  border-bottom: 2px solid rgb(216, 90, 157);
+  padding: 10px;
+}
+
+p {
+  padding: 15px;
+  margin: 20px;
+  border: 1px solid rgb(224, 78, 144);
+  border-radius: 10px;
+}
+
+a {
+  color: white;
+  background-color: rgb(224, 78, 144);
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+a:hover {
+  background-color: rgb(199, 47, 120);
+}
+
+img {
+  display: block;
+  margin: auto;
+  border-radius: 20px;
+}
+ 
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+.resaltar {
+  background-color: rgb(255, 255, 255);
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+button {
+  background-color: rgb(224, 78, 144);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+ul, ol {
+  padding: 20px;
+  margin: 20px;
+  border: 1px solid rgb(213, 73, 153);
+  border-radius: 10px;
+}
+
+li {
+  margin: 15px 0;
+}
+
+.foto {
+  width: 500px;
+  display: block;
+  margin: 30px auto;
+  border-radius: 20px;
+}
+
+form {
+  width: 50%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid rgb(230, 103, 160);
+  border-radius: 10px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
